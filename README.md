@@ -1,27 +1,38 @@
-# 💫 About Me:
-🔭 I’m currently working on modern and responsive web applications<br><br>👯 I’m looking to collaborate on frontend and open-source projects<br><br>🤝 I’m looking for help with advanced frontend architecture and performance optimization<br><br>🌱 I’m currently learning React, Next.js, TypeScript, and UI/UX best practices<br><br>💬 Ask me about HTML, CSS, JavaScript, React, and responsive design<br><br>⚡ Fun fact: I enjoy turning creative ideas into interactive user experiences
+# Hi, I'm Amirmohamad Karimian 👋
 
+**Frontend developer building modern, responsive web applications with React, Next.js, and TypeScript.**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amirm.code) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amirmohammadkarimian) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karimian.dev@gmail.com) 
+I turn ideas into clean, interactive user experiences — with a focus on responsive design, smooth interfaces, and code that's easy to maintain. I'm open to freelance projects and frontend roles.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=amirmohamadkarimian&theme=react&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=amirmohamadkarimian&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=amirmohamadkarimian&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔭 Currently building modern and responsive web applications
+- 👯 Open to collaborating on frontend and open-source projects
+- 💬 Ask me about HTML, CSS, JavaScript, React, and responsive design
+- ⚡ Fun fact: I enjoy turning creative ideas into interactive user experiences
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/amirmohammadkarimian) · [Instagram](https://instagram.com/amirm.code) · [karimian.dev@gmail.com](mailto:karimian.dev@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=amirmohamadkarimian&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🚀 Featured projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Aurelia — Real Estate Website](https://github.com/amirmohamadkarimian/real-estate-website) | Editorial-minimal landing page for a real estate brand, with a cinematic hero and cream content sections | React, Vite, Tailwind CSS |
+| [Travel Agency](https://github.com/amirmohamadkarimian/travel-agency) · [Live demo](https://travel-agency-murex-six.vercel.app) | Travel agency website, deployed on Vercel | JavaScript |
+| [Task Manager](https://github.com/amirmohamadkarimian/Task-Manager) | Task management app | TypeScript |
+| [Weather App](https://github.com/amirmohamadkarimian/weather-app) | Weather app with a clean, responsive UI | TypeScript |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=amirmohamadkarimian&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 💻 Tech stack
 
----
-[![](https://komarev.com/ghpvc/?username=amirmohamadkarimian&icon=0&color=0)](https://visitcount.itsvg.in)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)
 
+## 📊 GitHub stats
 
+![Amirmohamad's GitHub stats](https://github-readme-stats.shion.dev/api?username=amirmohamadkarimian&theme=react&hide_border=false&include_all_commits=false&count_private=false)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=amirmohamadkarimian&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
